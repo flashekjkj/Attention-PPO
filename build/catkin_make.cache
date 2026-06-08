@@ -1,2 +1,0 @@
-gazebo_ros_2Dmap_plugin-master:zxcar_base:zxcar_rl
--DCATKIN_DEVEL_PREFIX=/home/ysh/new/devel -DCMAKE_INSTALL_PREFIX=/home/ysh/new/install -G Unix Makefiles

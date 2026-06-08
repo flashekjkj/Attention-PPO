@@ -1,8 +1,0 @@
-prefix=/home/ysh/new/devel
-
-Name: zxcar_base
-Description: Description of zxcar_base
-Version: 0.0.0
-Cflags: -I/home/ysh/new/devel/include -I/home/ysh/new/src/zxcar_base/include
-Libs: -L${prefix}/lib -lzxcar_base -lset_model_color_plugin
-Requires: gazebo_plugins gazebo_ros gazebo_ros_control urdf xacro roscpp rospy geometry_msgs std_msgs message_runtime sensor_msgs
