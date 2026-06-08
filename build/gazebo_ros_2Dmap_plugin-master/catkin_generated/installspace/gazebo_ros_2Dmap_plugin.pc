@@ -1,0 +1,8 @@
+prefix=/home/ysh/new/install
+
+Name: gazebo_ros_2Dmap_plugin
+Description: Description of gazebo_ros_2Dmap_plugin
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

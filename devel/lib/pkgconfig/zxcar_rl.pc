@@ -1,0 +1,8 @@
+prefix=/home/ysh/new/devel
+
+Name: zxcar_rl
+Description: Description of zxcar_rl
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

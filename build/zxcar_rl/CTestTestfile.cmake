@@ -1,0 +1,6 @@
+# CMake generated Testfile for 
+# Source directory: /home/ysh/new/src/zxcar_rl
+# Build directory: /home/ysh/new/build/zxcar_rl
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.
